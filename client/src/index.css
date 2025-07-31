@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;600;700&display=swap');
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+  
+  /* Birthday invitation custom colors */
+  --burgundy: hsl(343, 75%, 32%);
+  --cream: hsl(36, 75%, 96%);
+  --rosegold: hsl(13, 48%, 76%);
+  --warmgold: hsl(48, 74%, 52%);
+  --blush: hsl(343, 25%, 94%);
+  --charcoal: hsl(0, 0%, 17%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-dancing {
+    font-family: 'Dancing Script', cursive;
+  }
+  
+  .text-burgundy {
+    color: hsl(343, 75%, 32%);
+  }
+  
+  .text-cream {
+    color: hsl(36, 75%, 96%);
+  }
+  
+  .text-rosegold {
+    color: hsl(13, 48%, 76%);
+  }
+  
+  .text-warmgold {
+    color: hsl(48, 74%, 52%);
+  }
+  
+  .text-charcoal {
+    color: hsl(0, 0%, 17%);
+  }
+  
+  .bg-burgundy {
+    background-color: hsl(343, 75%, 32%);
+  }
+  
+  .bg-cream {
+    background-color: hsl(36, 75%, 96%);
+  }
+  
+  .bg-rosegold {
+    background-color: hsl(13, 48%, 76%);
+  }
+  
+  .bg-warmgold {
+    background-color: hsl(48, 74%, 52%);
+  }
+  
+  .bg-blush {
+    background-color: hsl(343, 25%, 94%);
+  }
+  
+  .bg-charcoal {
+    background-color: hsl(0, 0%, 17%);
+  }
+  
+  .border-burgundy {
+    border-color: hsl(343, 75%, 32%);
+  }
+  
+  .border-rosegold {
+    border-color: hsl(13, 48%, 76%);
+  }
+  
+  .gradient-burgundy-gold {
+    background: linear-gradient(135deg, hsl(343, 75%, 32%), hsl(48, 74%, 52%));
+  }
+  
+  .gradient-rosegold-warmgold {
+    background: linear-gradient(to right, hsl(13, 48%, 76%), hsl(48, 74%, 52%));
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-out;
+}
+
+.decorative-border {
+  background: linear-gradient(45deg, hsl(48, 74%, 52%), hsl(13, 48%, 76%), hsl(48, 74%, 52%));
+  background-size: 300% 300%;
+  animation: gradientShift 4s ease infinite;
+}
+
+.photo-frame {
+  box-shadow: 
+    0 0 0 8px hsl(36, 75%, 96%),
+    0 0 0 12px hsl(13, 48%, 76%),
+    0 20px 40px rgba(139, 21, 56, 0.15);
+}
+
+.invitation-card {
+  background: linear-gradient(135deg, hsl(36, 75%, 96%) 0%, hsl(343, 25%, 94%) 100%);
+  box-shadow: 
+    0 25px 50px rgba(0,0,0,0.1),
+    0 12px 24px rgba(139, 21, 56, 0.08);
+}
+
+@media print {
+  .no-print { 
+    display: none !important; 
+  }
+  
+  .print-full { 
+    height: auto !important; 
+    min-height: 100vh !important; 
+  }
+  
+  body {
+    background: white !important;
+  }
+}
