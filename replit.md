@@ -29,9 +29,9 @@ The application follows a monorepo structure with clear separation between clien
 
 ### Backend Architecture
 - **Framework**: Express.js with TypeScript (ESM modules)
-- **Database**: PostgreSQL with Drizzle ORM
+- **Database**: PostgreSQL with Drizzle ORM (configured for Neon serverless)
 - **Validation**: Zod schemas for request/response validation
-- **Storage**: Dual storage implementation (in-memory for development, database for production)
+- **Storage**: DatabaseStorage implementation using PostgreSQL for data persistence
 - **API**: RESTful endpoints for RSVP operations
 
 ### Database Schema
