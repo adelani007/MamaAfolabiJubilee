@@ -122,7 +122,7 @@ export default function Gifts() {
                 Gift Registry
               </h1>
               <p className="text-cream/80 text-sm sm:text-base">
-                AFOLABI SIDIKAT ADUKE's 70th Birthday Celebration
+                Alhaja Afolabi Sidikat Aduke's 70th Birthday Celebration
               </p>
             </div>
             <Link href="/">
@@ -147,7 +147,7 @@ export default function Gifts() {
               Thoughtful Gift Ideas
             </h2>
             <p className="text-charcoal leading-relaxed mb-4">
-              Your presence is the greatest gift, but if you'd like to honor AFOLABI SIDIKAT ADUKE 
+              Your presence is the greatest gift, but if you'd like to honor Alhaja Afolabi Sidikat Aduke 
               with something special, here are some thoughtful suggestions. Please mark items as 
               purchased to help coordinate gifts.
             </p>

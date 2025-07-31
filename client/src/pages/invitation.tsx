@@ -10,7 +10,7 @@ import mumPhoto from "@assets/mum_1753971415993.jpg";
 export default function Invitation() {
   const handleShare = (platform: string) => {
     const url = window.location.href;
-    const text = "You're invited to AFOLABI SIDIKAT ADUKE's 70th Birthday Celebration!";
+    const text = "You're invited to Alhaja Afolabi Sidikat Aduke's 70th Birthday Celebration!";
     
     switch (platform) {
       case 'facebook':
@@ -70,13 +70,13 @@ export default function Invitation() {
             <div className="inline-block photo-frame rounded-full p-2 mb-6">
               <img 
                 src={mumPhoto} 
-                alt="AFOLABI SIDIKAT ADUKE - 70th Birthday Celebrant" 
+                alt="Alhaja Afolabi Sidikat Aduke - 70th Birthday Celebrant" 
                 className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover"
               />
             </div>
             
             <h2 className="font-playfair text-burgundy text-2xl sm:text-3xl md:text-4xl font-bold mb-2 leading-tight">
-              AFOLABI SIDIKAT ADUKE
+              Alhaja Afolabi Sidikat Aduke
             </h2>
             <div className="w-24 sm:w-32 h-0.5 gradient-rosegold-warmgold mx-auto mb-4"></div>
           </div>

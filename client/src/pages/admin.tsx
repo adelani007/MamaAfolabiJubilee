@@ -142,7 +142,7 @@ export default function Admin() {
                 Admin Dashboard
               </h1>
               <p className="text-cream/80 text-sm sm:text-base">
-                AFOLABI SIDIKAT ADUKE's 70th Birthday Celebration
+                Alhaja Afolabi Sidikat Aduke's 70th Birthday Celebration
               </p>
             </div>
             <Link href="/">
