@@ -24,7 +24,7 @@ export default function EventDetails() {
           </p>
         </div>
         
-        <div className="text-center md:text-left md:col-span-2">
+        <div className="text-center md:text-left">
           <div className="flex items-center justify-center md:justify-start mb-3">
             <MapPin className="text-burgundy text-xl mr-3 w-5 h-5" />
             <h4 className="font-playfair text-charcoal text-lg font-semibold">Venue</h4>
@@ -32,6 +32,16 @@ export default function EventDetails() {
           <p className="text-charcoal font-medium">
             17, Church Street, Ofada Town<br/>
             Mowe, Ogun State, Nigeria
+          </p>
+        </div>
+        
+        <div className="text-center md:text-left">
+          <div className="flex items-center justify-center md:justify-start mb-3">
+            <span className="text-burgundy text-xl mr-3">🧭</span>
+            <h4 className="font-playfair text-charcoal text-lg font-semibold">Directions</h4>
+          </div>
+          <p className="text-charcoal font-medium text-sm leading-relaxed">
+            Take a bus from Berger, alight at Mowe B/S. Cross to the other side and take napep going to Ofada roundabout. Take bike from there to Rod Hotel - the venue is beside Rod Hotel.
           </p>
         </div>
       </div>
