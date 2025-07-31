@@ -10,8 +10,8 @@ export default function CountdownTimer() {
   const [isExpired, setIsExpired] = useState(false);
 
   useEffect(() => {
-    // Birthday date: October 10th, 2024 at 6:00 PM
-    const birthdayDate = new Date('2024-10-10T18:00:00').getTime();
+    // Birthday date: October 11th, 2025 at 6:00 PM
+    const birthdayDate = new Date('2025-10-11T18:00:00').getTime();
     
     const updateCountdown = () => {
       const now = new Date().getTime();

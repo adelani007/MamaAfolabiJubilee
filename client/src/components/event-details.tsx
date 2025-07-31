@@ -10,7 +10,7 @@ export default function EventDetails() {
             <h4 className="font-playfair text-charcoal text-lg font-semibold">Date</h4>
           </div>
           <p className="text-charcoal font-medium">
-            Thursday, October 10th, 2024
+            Saturday, October 11th, 2025
           </p>
         </div>
         

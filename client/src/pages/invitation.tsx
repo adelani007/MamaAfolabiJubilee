@@ -226,7 +226,7 @@ export default function Invitation() {
               Created with love for AFOLABI SIDIKAT ADUKE's 70th Birthday Celebration
             </p>
             <p className="text-cream/50 text-xs mt-2">
-              Please RSVP by October 5th, 2024
+              Please RSVP by October 5th, 2025
             </p>
           </div>
         </div>
