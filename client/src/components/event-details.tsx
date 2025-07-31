@@ -30,8 +30,8 @@ export default function EventDetails() {
             <h4 className="font-playfair text-charcoal text-lg font-semibold">Venue</h4>
           </div>
           <p className="text-charcoal font-medium">
-            [Venue Name and Address]<br/>
-            [City, State, ZIP Code]
+            17, Church Street, Ofada Town<br/>
+            Mowe, Ogun State, Nigeria
           </p>
         </div>
       </div>

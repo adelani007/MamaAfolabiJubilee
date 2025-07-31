@@ -88,3 +88,14 @@ The application is configured for deployment with:
    - In-memory storage fallback for local development
 
 The architecture supports both development and production environments, with the storage layer abstracting between in-memory (development) and PostgreSQL (production) implementations.
+
+## Recent Changes
+
+### July 31, 2025
+- **Gift Registry Feature**: Added comprehensive gift registry system with database persistence
+  - Created gift registry page (/gifts) with purchase tracking functionality
+  - Added admin interface for managing gift items (add/delete operations)
+  - Implemented PostgreSQL schema for gift_items table with categories and priority levels
+  - Added gift registry link to main invitation page
+  - Created sample gift items across multiple categories (Books, Fashion, Health, etc.)
+- **Address Update**: Changed venue to "17, Church Street, Ofada Town, Mowe, Ogun State, Nigeria"
