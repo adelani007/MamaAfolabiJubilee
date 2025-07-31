@@ -12,7 +12,7 @@ export default function ContactInfo() {
           <Users className="text-burgundy text-lg mr-4 w-6 h-6" />
           <div>
             <p className="font-medium text-charcoal">Event Organizer</p>
-            <p className="text-charcoal">[Organizer Name]</p>
+            <p className="text-charcoal">THE AFOLABI'S</p>
           </div>
         </div>
         
@@ -20,7 +20,7 @@ export default function ContactInfo() {
           <Phone className="text-burgundy text-lg mr-4 w-6 h-6" />
           <div>
             <p className="font-medium text-charcoal">Phone</p>
-            <p className="text-charcoal">[Phone Number]</p>
+            <p className="text-charcoal">07036535659</p>
           </div>
         </div>
         
@@ -28,7 +28,7 @@ export default function ContactInfo() {
           <Mail className="text-burgundy text-lg mr-4 w-6 h-6" />
           <div>
             <p className="font-medium text-charcoal">Email</p>
-            <p className="text-charcoal">[Email Address]</p>
+            <p className="text-charcoal">hammedafolabi017@gmail.com</p>
           </div>
         </div>
       </div>
