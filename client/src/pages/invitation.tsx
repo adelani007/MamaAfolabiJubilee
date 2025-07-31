@@ -4,6 +4,7 @@ import RsvpForm from "@/components/rsvp-form";
 import EventDetails from "@/components/event-details";
 import ContactInfo from "@/components/contact-info";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 import mumPhoto from "@assets/mum_1753971415993.jpg";
 
 export default function Invitation() {
@@ -212,13 +213,20 @@ export default function Invitation() {
       {/* Footer */}
       <footer className="bg-charcoal text-cream py-8 px-4 no-print relative z-10">
         <div className="container mx-auto max-w-4xl text-center">
-          <div className="mb-6">
+          <div className="mb-6 space-x-4">
             <Button 
               onClick={handlePrint}
-              className="bg-burgundy hover:bg-burgundy/90 text-white px-6 py-3 rounded-lg mr-4"
+              className="bg-burgundy hover:bg-burgundy/90 text-white px-6 py-3 rounded-lg"
             >
               🖨️ Print Invitation
             </Button>
+            <Link href="/admin">
+              <Button 
+                className="bg-charcoal hover:bg-charcoal/90 text-white px-6 py-3 rounded-lg"
+              >
+                👥 View RSVPs
+              </Button>
+            </Link>
           </div>
           
           <div className="border-t border-cream/20 pt-6">
