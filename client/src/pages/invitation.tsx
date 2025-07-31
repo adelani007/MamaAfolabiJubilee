@@ -236,10 +236,13 @@ export default function Invitation() {
           
           <div className="border-t border-cream/20 pt-6">
             <p className="text-cream/70 text-sm">
-              Created with love for AFOLABI SIDIKAT ADUKE's 70th Birthday Celebration
+              Created with love for Alhaja Afolabi Sidikat Aduke's 70th Birthday Celebration
             </p>
             <p className="text-cream/50 text-xs mt-2">
               Please RSVP by October 5th, 2025
+            </p>
+            <p className="text-cream/40 text-xs mt-3">
+              Designed by Alaafin (CEO ADUTECH EMPIRE)
             </p>
           </div>
         </div>
