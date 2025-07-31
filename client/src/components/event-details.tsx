@@ -20,7 +20,7 @@ export default function EventDetails() {
             <h4 className="font-playfair text-charcoal text-lg font-semibold">Time</h4>
           </div>
           <p className="text-charcoal font-medium">
-            6:00 PM - 10:00 PM
+            10:00 AM prompt
           </p>
         </div>
         
