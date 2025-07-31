@@ -205,3 +205,95 @@
     background: white !important;
   }
 }
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  .invitation-card {
+    margin: 0 8px;
+    padding: 1.5rem !important;
+  }
+  
+  .photo-frame img {
+    width: 120px !important;
+    height: 120px !important;
+  }
+  
+  .font-dancing {
+    line-height: 1.1 !important;
+  }
+  
+  .decorative-border {
+    width: 16px !important;
+    height: 2px !important;
+  }
+  
+  .container {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  .animate-float {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .invitation-card {
+    margin: 0 4px;
+    padding: 1rem !important;
+  }
+  
+  .photo-frame img {
+    width: 100px !important;
+    height: 100px !important;
+  }
+  
+  .gradient-burgundy-gold {
+    padding: 0.75rem 1rem !important;
+  }
+  
+  .grid.md\\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  
+  .grid.md\\:grid-cols-3 {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  
+  .space-x-4 > * + * {
+    margin-left: 0 !important;
+    margin-top: 0.5rem;
+  }
+  
+  .space-x-4 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* Touch-friendly buttons */
+@media (hover: none) and (pointer: coarse) {
+  .hover\\:scale-105:hover {
+    transform: scale(1.02);
+  }
+  
+  button, .button {
+    min-height: 44px;
+    padding: 0.75rem 1rem;
+  }
+}
+
+/* Landscape mobile adjustments */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .min-h-screen {
+    min-height: auto;
+  }
+  
+  .py-8 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+}

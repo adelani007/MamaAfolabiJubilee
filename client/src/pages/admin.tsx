@@ -47,20 +47,21 @@ export default function Admin() {
     <div className="min-h-screen bg-gradient-to-br from-blush via-cream to-rosegold">
       {/* Header */}
       <header className="bg-charcoal text-cream shadow-lg">
-        <div className="container mx-auto px-4 py-6">
-          <div className="flex items-center justify-between">
+        <div className="container mx-auto px-4 py-4 sm:py-6">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
-              <h1 className="font-playfair text-3xl font-bold mb-2">
+              <h1 className="font-playfair text-2xl sm:text-3xl font-bold mb-1 sm:mb-2">
                 RSVP Management
               </h1>
-              <p className="text-cream/80">
+              <p className="text-cream/80 text-sm sm:text-base">
                 AFOLABI SIDIKAT ADUKE's 70th Birthday Celebration
               </p>
             </div>
             <Link href="/">
-              <Button variant="outline" className="border-cream text-cream hover:bg-cream hover:text-charcoal">
+              <Button variant="outline" className="border-cream text-cream hover:bg-cream hover:text-charcoal text-sm sm:text-base">
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Back to Invitation
+                <span className="hidden sm:inline">Back to Invitation</span>
+                <span className="sm:hidden">Back</span>
               </Button>
             </Link>
           </div>
@@ -118,13 +119,13 @@ export default function Admin() {
             rsvps.map((rsvp) => (
               <Card key={rsvp.id} className="bg-white shadow-lg">
                 <CardContent className="p-6">
-                  <div className="grid md:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-6">
                     <div>
-                      <div className="flex items-center justify-between mb-4">
-                        <h3 className="font-playfair text-xl font-bold text-charcoal">
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-4 gap-2">
+                        <h3 className="font-playfair text-lg sm:text-xl font-bold text-charcoal">
                           {rsvp.name}
                         </h3>
-                        <Badge variant="secondary" className="bg-burgundy text-white">
+                        <Badge variant="secondary" className="bg-burgundy text-white self-start sm:self-auto">
                           {rsvp.guests} {rsvp.guests === 1 ? 'Guest' : 'Guests'}
                         </Badge>
                       </div>

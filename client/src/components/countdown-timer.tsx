@@ -51,30 +51,30 @@ export default function CountdownTimer() {
       <h4 className="font-playfair text-burgundy text-xl font-semibold mb-4">
         Celebration Countdown
       </h4>
-      <div className="flex justify-center space-x-4">
+      <div className="flex justify-center space-x-2 sm:space-x-4">
         <div className="text-center">
-          <div className="font-playfair text-3xl font-bold text-burgundy">
+          <div className="font-playfair text-2xl sm:text-3xl font-bold text-burgundy">
             {timeLeft.days.toString().padStart(2, '0')}
           </div>
-          <div className="text-charcoal text-sm">Days</div>
+          <div className="text-charcoal text-xs sm:text-sm">Days</div>
         </div>
         <div className="text-center">
-          <div className="font-playfair text-3xl font-bold text-burgundy">
+          <div className="font-playfair text-2xl sm:text-3xl font-bold text-burgundy">
             {timeLeft.hours.toString().padStart(2, '0')}
           </div>
-          <div className="text-charcoal text-sm">Hours</div>
+          <div className="text-charcoal text-xs sm:text-sm">Hours</div>
         </div>
         <div className="text-center">
-          <div className="font-playfair text-3xl font-bold text-burgundy">
+          <div className="font-playfair text-2xl sm:text-3xl font-bold text-burgundy">
             {timeLeft.minutes.toString().padStart(2, '0')}
           </div>
-          <div className="text-charcoal text-sm">Minutes</div>
+          <div className="text-charcoal text-xs sm:text-sm">Minutes</div>
         </div>
         <div className="text-center">
-          <div className="font-playfair text-3xl font-bold text-burgundy">
+          <div className="font-playfair text-2xl sm:text-3xl font-bold text-burgundy">
             {timeLeft.seconds.toString().padStart(2, '0')}
           </div>
-          <div className="text-charcoal text-sm">Seconds</div>
+          <div className="text-charcoal text-xs sm:text-sm">Seconds</div>
         </div>
       </div>
     </div>

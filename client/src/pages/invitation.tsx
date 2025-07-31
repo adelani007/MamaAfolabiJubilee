@@ -52,12 +52,12 @@ export default function Invitation() {
       </div>
 
       {/* Header */}
-      <header className="relative py-6 px-4 text-center z-10">
+      <header className="relative py-4 md:py-6 px-4 text-center z-10">
         <div className="animate-fade-in">
-          <h1 className="font-dancing text-burgundy text-4xl md:text-6xl font-bold mb-2">
+          <h1 className="font-dancing text-burgundy text-3xl sm:text-4xl md:text-6xl font-bold mb-2">
             You're Invited
           </h1>
-          <div className="w-24 h-1 decorative-border mx-auto rounded-full"></div>
+          <div className="w-16 md:w-24 h-1 decorative-border mx-auto rounded-full"></div>
         </div>
       </header>
 
@@ -75,25 +75,25 @@ export default function Invitation() {
               />
             </div>
             
-            <h2 className="font-playfair text-burgundy text-3xl md:text-4xl font-bold mb-2">
+            <h2 className="font-playfair text-burgundy text-2xl sm:text-3xl md:text-4xl font-bold mb-2 leading-tight">
               AFOLABI SIDIKAT ADUKE
             </h2>
-            <div className="w-32 h-0.5 gradient-rosegold-warmgold mx-auto mb-4"></div>
+            <div className="w-24 sm:w-32 h-0.5 gradient-rosegold-warmgold mx-auto mb-4"></div>
           </div>
 
           {/* Birthday Announcement */}
           <div className="text-center mb-10">
-            <h3 className="font-dancing text-burgundy text-5xl md:text-6xl font-bold mb-4">
+            <h3 className="font-dancing text-burgundy text-4xl sm:text-5xl md:text-6xl font-bold mb-4 leading-tight">
               70th Birthday
             </h3>
-            <p className="font-playfair text-charcoal text-xl md:text-2xl mb-6 leading-relaxed">
-              Join us as we celebrate seven decades of<br/>
+            <p className="font-playfair text-charcoal text-lg sm:text-xl md:text-2xl mb-6 leading-relaxed px-2">
+              Join us as we celebrate seven decades of<br className="hidden sm:block"/>
               <span className="text-burgundy font-semibold">love, wisdom, and beautiful memories</span>
             </p>
             
             {/* Age Highlight */}
-            <div className="inline-flex items-center gradient-burgundy-gold rounded-full px-6 py-3 mb-6">
-              <span className="text-white font-playfair text-2xl font-bold">
+            <div className="inline-flex items-center gradient-burgundy-gold rounded-full px-4 sm:px-6 py-2 sm:py-3 mb-6 mx-2">
+              <span className="text-white font-playfair text-lg sm:text-xl md:text-2xl font-bold text-center">
                 Celebrating 70 Years of Life
               </span>
             </div>
@@ -106,10 +106,10 @@ export default function Invitation() {
           <CountdownTimer />
 
           {/* Special Message */}
-          <div className="text-center gradient-burgundy-gold rounded-2xl p-6 text-white mb-8">
-            <p className="font-playfair text-lg md:text-xl italic leading-relaxed">
-              "Your presence is the greatest gift.<br/>
-              Let's come together to honor a remarkable woman<br/>
+          <div className="text-center gradient-burgundy-gold rounded-2xl p-4 sm:p-6 text-white mb-8 mx-2">
+            <p className="font-playfair text-base sm:text-lg md:text-xl italic leading-relaxed">
+              "Your presence is the greatest gift.<br className="hidden sm:block"/>
+              Let's come together to honor a remarkable woman<br className="hidden sm:block"/>
               and celebrate the joy she brings to all our lives."
             </p>
           </div>
@@ -213,16 +213,16 @@ export default function Invitation() {
       {/* Footer */}
       <footer className="bg-charcoal text-cream py-8 px-4 no-print relative z-10">
         <div className="container mx-auto max-w-4xl text-center">
-          <div className="mb-6 space-x-4">
+          <div className="mb-6 flex flex-col sm:flex-row gap-3 sm:gap-4 items-center justify-center">
             <Button 
               onClick={handlePrint}
-              className="bg-burgundy hover:bg-burgundy/90 text-white px-6 py-3 rounded-lg"
+              className="bg-burgundy hover:bg-burgundy/90 text-white px-6 py-3 rounded-lg w-full sm:w-auto"
             >
               🖨️ Print Invitation
             </Button>
-            <Link href="/admin">
+            <Link href="/admin" className="w-full sm:w-auto">
               <Button 
-                className="bg-charcoal hover:bg-charcoal/90 text-white px-6 py-3 rounded-lg"
+                className="bg-charcoal hover:bg-charcoal/90 text-white px-6 py-3 rounded-lg w-full"
               >
                 👥 View RSVPs
               </Button>
