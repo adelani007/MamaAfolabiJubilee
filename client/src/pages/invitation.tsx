@@ -162,7 +162,12 @@ export default function Invitation() {
                   <Gift className="text-burgundy mr-3 mt-1 w-4 h-4" />
                   <div>
                     <span className="font-medium">Gifts:</span>
-                    <span> Your presence is the only present needed</span>
+                    <span> Your presence is the only present needed, but if you'd like to honor her with something special, </span>
+                    <Link href="/gifts">
+                      <span className="text-burgundy underline hover:text-burgundy/80 cursor-pointer font-medium">
+                        view our gift registry
+                      </span>
+                    </Link>
                   </div>
                 </div>
               </div>
