@@ -37,19 +37,38 @@ export default function Invitation() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blush via-cream to-rosegold">
-      {/* Floating decorative elements */}
-      <div className="fixed inset-0 overflow-hidden pointer-events-none opacity-10 z-0">
-        <div className="animate-float absolute top-10 left-10 text-warmgold text-4xl">
+    <div className="min-h-screen bg-celebration-gradient relative overflow-hidden">
+      {/* Enhanced floating decorative elements */}
+      <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        {/* Animated birthday decorations */}
+        <div className="animate-float absolute top-10 left-10 text-6xl opacity-20" style={{color: 'hsl(48, 74%, 52%)', animationDelay: '0s'}}>
           <Cake />
         </div>
-        <div className="animate-float absolute top-20 right-16 text-rosegold text-3xl" style={{animationDelay: '2s'}}>
+        <div className="animate-float absolute top-20 right-16 text-5xl opacity-25" style={{color: 'hsl(328, 85%, 70%)', animationDelay: '2s'}}>
           <Gift />
         </div>
-        <div className="animate-float absolute bottom-20 left-20 text-burgundy text-2xl" style={{animationDelay: '4s'}}>
+        <div className="animate-float absolute bottom-20 left-20 text-4xl opacity-20" style={{color: 'hsl(343, 75%, 32%)', animationDelay: '4s'}}>
           <Heart />
         </div>
+        <div className="animate-float absolute top-40 left-1/3 text-3xl opacity-15" style={{color: 'hsl(262, 52%, 88%)', animationDelay: '1s'}}>
+          🎈
+        </div>
+        <div className="animate-float absolute bottom-40 right-1/4 text-4xl opacity-20" style={{color: 'hsl(152, 68%, 85%)', animationDelay: '3s'}}>
+          🎉
+        </div>
+        <div className="animate-float absolute top-1/2 right-10 text-3xl opacity-15" style={{color: 'hsl(32, 94%, 68%)', animationDelay: '5s'}}>
+          ✨
+        </div>
+        <div className="animate-float absolute bottom-10 left-1/2 text-4xl opacity-20" style={{color: 'hsl(16, 82%, 65%)', animationDelay: '6s'}}>
+          🌟
+        </div>
+        <div className="animate-float absolute top-1/3 left-16 text-3xl opacity-15" style={{color: 'hsl(25, 85%, 75%)', animationDelay: '7s'}}>
+          🎊
+        </div>
       </div>
+      
+      {/* Subtle pattern overlay */}
+      <div className="fixed inset-0 bg-party-pattern opacity-30 z-0"></div>
 
       {/* Header */}
       <header className="relative py-4 md:py-6 px-4 text-center z-10">

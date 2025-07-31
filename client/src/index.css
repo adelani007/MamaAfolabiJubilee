@@ -26,13 +26,21 @@
   --ring: hsl(20, 14.3%, 4.1%);
   --radius: 0.5rem;
   
-  /* Birthday invitation custom colors */
+  /* Birthday invitation custom colors - Enhanced */
   --burgundy: hsl(343, 75%, 32%);
   --cream: hsl(36, 75%, 96%);
   --rosegold: hsl(13, 48%, 76%);
   --warmgold: hsl(48, 74%, 52%);
   --blush: hsl(343, 25%, 94%);
   --charcoal: hsl(0, 0%, 17%);
+  
+  /* Additional vibrant colors */
+  --coral: hsl(16, 82%, 65%);
+  --peach: hsl(25, 85%, 75%);
+  --lavender: hsl(262, 52%, 88%);
+  --mint: hsl(152, 68%, 85%);
+  --sunset: hsl(32, 94%, 68%);
+  --fuchsia: hsl(328, 85%, 70%);
 }
 
 .dark {
@@ -136,6 +144,47 @@
   .gradient-rosegold-warmgold {
     background: linear-gradient(to right, hsl(13, 48%, 76%), hsl(48, 74%, 52%));
   }
+  
+  /* Beautiful animated background gradients */
+  .bg-celebration-gradient {
+    background: linear-gradient(135deg, 
+      hsl(16, 82%, 65%) 0%,
+      hsl(25, 85%, 75%) 15%,
+      hsl(13, 48%, 76%) 30%,
+      hsl(48, 74%, 52%) 45%,
+      hsl(328, 85%, 70%) 60%,
+      hsl(262, 52%, 88%) 75%,
+      hsl(152, 68%, 85%) 90%,
+      hsl(32, 94%, 68%) 100%
+    );
+    background-size: 400% 400%;
+    animation: celebrationShift 15s ease infinite;
+  }
+  
+  .bg-party-pattern {
+    background: 
+      radial-gradient(circle at 20% 30%, hsla(328, 85%, 70%, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, hsla(262, 52%, 88%, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 40% 80%, hsla(152, 68%, 85%, 0.2) 0%, transparent 50%),
+      radial-gradient(circle at 90% 20%, hsla(32, 94%, 68%, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 10% 90%, hsla(16, 82%, 65%, 0.2) 0%, transparent 50%),
+      linear-gradient(135deg, hsl(343, 25%, 94%) 0%, hsl(36, 75%, 96%) 100%);
+    background-size: 600px 600px, 800px 800px, 400px 400px, 500px 500px, 700px 700px, 100% 100%;
+    animation: patternMove 20s linear infinite;
+  }
+  
+  .bg-festive-sparkle {
+    background:
+      radial-gradient(2px 2px at 20px 30px, hsla(48, 74%, 52%, 0.8), transparent),
+      radial-gradient(2px 2px at 40px 70px, hsla(328, 85%, 70%, 0.6), transparent),
+      radial-gradient(1px 1px at 90px 40px, hsla(262, 52%, 88%, 0.8), transparent),
+      radial-gradient(1px 1px at 130px 80px, hsla(152, 68%, 85%, 0.6), transparent),
+      radial-gradient(2px 2px at 160px 30px, hsla(32, 94%, 68%, 0.8), transparent),
+      linear-gradient(135deg, hsl(343, 25%, 94%) 0%, hsl(36, 75%, 96%) 100%);
+    background-repeat: repeat;
+    background-size: 200px 100px;
+    animation: sparkleMove 25s linear infinite;
+  }
 }
 
 @keyframes float {
@@ -157,6 +206,35 @@
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
+}
+
+@keyframes celebrationShift {
+  0% { background-position: 0% 0%; }
+  25% { background-position: 100% 0%; }
+  50% { background-position: 100% 100%; }
+  75% { background-position: 0% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+@keyframes patternMove {
+  0% { background-position: 0px 0px, 0px 0px, 0px 0px, 0px 0px, 0px 0px, 0px 0px; }
+  100% { background-position: 600px 0px, -800px 0px, 400px 0px, -500px 0px, 700px 0px, 0px 0px; }
+}
+
+@keyframes sparkleMove {
+  0% { background-position: 0px 0px; }
+  100% { background-position: 200px 100px; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
 }
 
 .animate-float {

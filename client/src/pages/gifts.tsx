@@ -112,7 +112,7 @@ export default function Gifts() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blush via-cream to-rosegold">
+    <div className="min-h-screen bg-festive-sparkle relative">
       {/* Header */}
       <header className="bg-charcoal text-cream shadow-lg">
         <div className="container mx-auto px-4 py-4 sm:py-6">
